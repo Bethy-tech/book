@@ -29,3 +29,4 @@ Software engineers have a responsibility to develop reliable, secure and environ
 ## 6. Conclusion
 
 Software brings many benefits to the economy and society and can support environmental protection. However, it also creates challenges such as job displacement, privacy risks and energy consumption. Responsible software development is important to maximize its benefits while reducing its negative effects.
+Software developers should also consider the long-term effects of their products. They should regularly update software, fix security problems, reduce unnecessary energy consumption, and make their systems accessible to different users.
