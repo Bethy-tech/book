@@ -1,8 +1,8 @@
-Software Certification and Licensing
+#  Software Certification and Licensing
 
 
 
-1\. Introduction
+### 1\. Introduction
 
 
 
@@ -10,7 +10,7 @@ Software certification and licensing are important aspects of software engineeri
 
 
 
-2\. Software Certification
+## 2\. Software Certification
 
 
 
@@ -18,7 +18,7 @@ Software certification is the process of verifying that a software product, syst
 
 
 
-Certification helps to:
+## Certification helps to:
 
 
 
@@ -32,7 +32,7 @@ Certification helps to:
 
 
 
-3\. Types of Software Certification
+## 3\. Types of Software Certification
 
 
 
@@ -44,7 +44,7 @@ Certification helps to:
 
 
 
-4\. Software Licensing
+## 4\. Software Licensing
 
 
 
@@ -56,7 +56,7 @@ It protects the rights of software developers and determines what users are allo
 
 
 
-5\. Types of Software Licenses
+## 5\. Types of Software Licenses
 
 
 
@@ -70,7 +70,7 @@ It protects the rights of software developers and determines what users are allo
 
 
 
-6\. Importance of Software Licensing
+## 6\. Importance of Software Licensing
 
 
 
@@ -86,7 +86,7 @@ It protects the rights of software developers and determines what users are allo
 
 
 
-7\. Conclusion
+## 7\. Conclusion
 
 
 
