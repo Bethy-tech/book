@@ -10,6 +10,8 @@ Accreditation recognizes that an educational program meets established standards
 Accredited software engineering programs help students develop professional skills.
 Using Git branches and reviewing changes supports professional teamwork.
 
+Professional certification can demonstrate an individual's skills.
+
 ## Example Git Commands
 
 Check the status of your work:
