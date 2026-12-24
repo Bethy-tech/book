@@ -12,6 +12,8 @@ Using Git branches and reviewing changes supports professional teamwork.
 
 Professional certification can demonstrate an individual's skills.
 
+Accreditation helps students evaluate the quality of an educational program.
+
 ## Example Git Commands
 
 Check the status of your work:
